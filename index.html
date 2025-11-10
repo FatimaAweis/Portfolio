@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fatima's Portfolio</title>
+    <link rel="shortcut icon" href="./logo.jpg" sizes="128x128" href="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="nameLogo">Fatima <span>Aweis</span></a>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#techstack">Tech Stack</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      
+      <a href="#contact" class="letsbuild">Hire Me!</a>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-container">
+            <img src="./logo.jpg" alt="Fatima's logo" />
+        </div>       
+        
+      <div class="homeinfo">
+        <h1>Hi, my name is <span>Fatima</span></h1>
+        <h4>
+          I’m an aspiring <span> Software Developer</span> passionate about bringing ideas to life through thoughtful design and smart logic.
+        </h4>
+        <div class="social-wrapper">
+          <a href="./Fatima Aweis cv.docx" class="btn-cv" target="_blank">Download CV</a>
+          <a
+            href="https://github.com/FatimaAweis"
+            class="social-icon"
+            target="_blank"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/fatima-aweis-8795a1207/"
+            class="social-icon"
+            target="_blank"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="techstack" id="techstack">
+    <h2 class="heading">My <span>Tech Stack</span></h2>
+
+    <div class="techstack-container">
+
+        <div class="techstack-box">
+          <div class="techstack-info">
+              <i class="fa-brands fa-html5"></i>
+              <h4>HTML</h4>
+          </div>
+        </div>
+
+        <div class="techstack-box">
+          <div class="techstack-info">
+              <i class="fa-brands fa-css3-alt"></i>
+              <h4>CSS</h4>
+          </div>
+        </div>
+
+        <div class="techstack-box">
+          <div class="techstack-info">
+              <i class="fa-brands fa-js"></i>
+              <h4>JavaScript</h4>
+          </div>
+        </div>
+
+        <div class="techstack-box">
+          <div class="techstack-info">
+              <i class="fa-solid fa-database"></i>
+              <h4>SQL</h4>
+          </div>
+          </div>
+
+          <div class="techstack-box">
+          <div class="techstack-info">
+              <i class="fa-brands fa-github"></i>
+              <h4>GitHub</h4>
+          </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="project-box">
+
+          <div class="project-card">
+              <h2>Tip Calculator <p>(HTML, CSS, JavaScript) </p></h2>
+              <p> Lets users enter a bill amount and choose a tip percentage, then calculates and displays the tip based on their input.</p>
+                <a href="/Porjects/Tip_Calculator/Tip_Cal.html"  class="btn-project"  target="_blank"> View Project</a>
+          </div>
+
+            <div class="project-card">
+              <h2>Guess the Number <p>(HTML, CSS, JavaScript) </p></h2>
+              <p> JavaScript based number guessing game featuring real time feedback and reset option.</p>
+                <a href="/Porjects/GuessTheNumber/gtn.html"  class="btn-project"  target="_blank"> View Project</a>
+          </div>
+
+          <div class="project-card">
+            <h2>Console Quest<P>(C#)</P></h2>
+            <p>C# console RPG using loops, lists, and arrays to manage player inventory and progression.</p>
+              <a href="/roleplayinggame/Program.cs" class="btn-project" taregt="_blank"> View Project</a>
+          </div>
+        </div>
+
+    </section>
+
+    <section class="contact-container" id="contact">
+      <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+        <div class="contact-left-title">
+          <h2>Let's Work <span>Together!</h2>
+        </div>
+        <input type="hidden" name="access_key" value="25a11611-8dfb-451c-a089-baf879f897b3">
+        <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required>
+        <input type="email" name="email" placeholder="Your Email" class="contact-inputs" required>
+        <textarea name="message" placeholder="Your Message" class="contact-inputs" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    
+
+    </section>
+  </body>
+</html> 
